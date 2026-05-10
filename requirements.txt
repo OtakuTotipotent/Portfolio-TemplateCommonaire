@@ -3,7 +3,7 @@ dj-database-url==3.0.1
 Django==5.2.5
 django-appconf==1.1.0
 django-compressor==4.5.1
-pillow==11.3.0
+pillow==12.2.0
 python-decouple==3.8
 python-dotenv==1.1.1
 rcssmin==1.1.2
